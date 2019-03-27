@@ -1,23 +1,3 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-
-<html>
-<head>
-	
-	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
-	<title></title>
-	<meta name="generator" content="LibreOffice 6.0.7.3 (Linux)"/>
-	<meta name="created" content="2019-03-27T20:56:36.662916105"/>
-	<meta name="changed" content="2019-03-27T21:02:17.836806316"/>
-	
-	<style type="text/css">
-		body,div,table,thead,tbody,tfoot,tr,th,td,p { font-family:"Liberation Sans"; font-size:x-small }
-		a.comment-indicator:hover + comment { background:#ffd; position:absolute; display:block; border:1px solid black; padding:0.5em;  } 
-		a.comment-indicator { background:red; display:inline-block; border:1px solid black; width:0.5em; height:0.5em;  } 
-		comment { display:none;  } 
-	</style>
-	
-</head>
-
 <body>
 <table cellspacing="0" border="0">
 	<colgroup span="2" width="85"></colgroup>
@@ -65,5 +45,3 @@
 </table>
 <!-- ************************************************************************** -->
 </body>
-
-</html>
