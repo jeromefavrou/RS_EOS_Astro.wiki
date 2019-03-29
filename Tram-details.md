@@ -9,21 +9,21 @@ for the future "...." are the datas in (str); exemple (0x31 0x30 0x32 = "102") (
 this is the list of the tram and the structure of data <br/><br/>
 
 ###  Version
-send by client:               * 0x01 0x05 0x04 <br/>
-normal responding  of server: * 0x01 0x06 .... 0x04 <br/>
+send by client :              * `0x01 0x05 0x04` <br/>
+normal responding  of server: * `0x01 0x06 .... 0x04` <br/>
 
 ###  Close server
-send by client:               * 0x01 0x00 0x04 <br/>
-normal responding  of server: * no responding <br/>
+send by client:               * `0x01 0x00 0x04` <br/>
+normal responding  of server: * `no responding` <br/>
 
 ###  Check_Apn
-send by client:               * 0x01 0x3A 0x04 <br/>
-normal responding  of server: * 0x01 0x06 0x04 <br/>
+send by client:               * `0x01 0x3A 0x04` <br/>
+normal responding  of server: * `0x01 0x06 0x04` <br/>
 
 ###  Capture_Eos_Dslr
-send by client:               * 0x01 0x3D .... 0x04 ; [exposure] <br/>
-normal responding  of server: * 0x01 0x06 0x04 <br/>
+send by client:               * `0x01 0x3D .... 0x04` ; [exposure] <br/>
+normal responding  of server: * `0x01 0x06 0x04` <br/>
 
 ###  Download
-send by client:               * 0x01 0x3E .... 0x1F .... 0x1F .... 0x1F 0x04 ;[file_path;file_name;file_dest]<br/>
-normal responding  of server: * 0x01 0x06 0x04 <br/>
+send by client:               * `0x01 0x3E .... 0x1F .... 0x1F .... 0x1F 0x04` ;[file_path;file_name;file_dest]<br/>
+normal responding  of server: * `0x01 0x06 0x04` <br/>
