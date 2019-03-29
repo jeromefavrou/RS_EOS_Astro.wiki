@@ -10,7 +10,7 @@ we are going to use this file path for guide "/home/pi/RS_EOS_Astro/RS_EOS_Astro
 3. edit this file as this picture (replace pi by your user name and edit path file if need <br/>
 <img src="https://github.com/jeromefavrou/RS_EOS_Astro/blob/master/guide_sh.png"/> <br/> <br/>
 4. save as "rs_eos_Astro" in  "/etc/init.d" <br/> <br/>
-5. create a dynamic link of this scritp in the "/etc/rc3.d","/etc/rc3.d","/etc/rc5.d","/etc/rc6.d" <br/>
+5. create a symbolic link of this script in the "/etc/rc3.d","/etc/rc3.d","/etc/rc5.d","/etc/rc6.d" <br/>
 -> `sudo ln -s /etc/init.d/rs_eos_Astro /etc/rc3.d/S01rs_eos_Astro` <br/>
 -> `sudo ln -s /etc/init.d/rs_eos_Astro /etc/rc4.d/S01rs_eos_Astro` <br/>
 -> `sudo ln -s /etc/init.d/rs_eos_Astro /etc/rc5.d/S01rs_eos_Astro` <br/>
