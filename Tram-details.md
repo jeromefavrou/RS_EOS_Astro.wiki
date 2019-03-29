@@ -25,7 +25,7 @@ send by client:               * `0x01 0x3D .... 0x04` ;[exposure] <br/>
 normal responding  of server: * `0x01 0x06 0x04` <br/>
 
 ###  Download
-send by client:               * `0x01 0x3E .... 0x1F .... 0x1F .... 0x1F 0x04` ;[file_path;file_name;file_dest]<br/>
+send by client:               * `0x01 0x3E .... 0x1F .... 0x1F .... 0x1F 0x04` ;[folder_path;file_name;file_dest]<br/>
 normal responding  of server: * `0x01 0x06 0x04` <br/>
 
 ###  Delete_File
