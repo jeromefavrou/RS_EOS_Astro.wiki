@@ -20,6 +20,14 @@ normal responding  of server: * `no responding` <br/>
 send by client:               * `0x01 0x3A 0x04` <br/>
 normal responding  of server: * `0x01 0x06 0x04` <br/>
 
+###  Set_config
+send by client:               * `0x01 0x3B 0xXX .... 0x04`; 0xXX can be 0x61 to 0x67; [value]<br/>
+normal responding  of server: * `0x01 0x06 0x04` <br/>
+
+###  Get_Config
+send by client:               * `0x01 0x3C 0xXX .... 0x04`; 0xXX can be 0x61 to 0x67; [value] <br/>
+normal responding  of server: * `0x01 0x06 .... 0x1F .... 0x1F .... 0x1F 0x04`;[value_x;value_x+1;value_x+2;...] <br/>
+
 ###  Capture_Eos_Dslr
 send by client:               * `0x01 0x3D .... 0x04` ;[exposure] <br/>
 normal responding  of server: * `0x01 0x06 0x04` <br/>
