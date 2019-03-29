@@ -34,7 +34,7 @@ normal responding  of server: * `0x01 0x06 0x04` <br/>
 
 ###  Ls_Files
 send by client:               * `0x01 0x40 0x04` ;<br/>
-normal responding  of server: * `0x01 0x06 .... GS .... US .... US .... GS .... US 0x04` ; [path_folder_x,file_x,file_x+1,path_folder_y,file_y,...] <br/>
+normal responding  of server: * `0x01 0x06 .... 0x1D .... 0x1F .... 0x1F .... 0x1D .... 0x1F 0x04` ; [path_folder_x,file_x,file_x+1,path_folder_y,file_y,...] <br/>
 
 ###  Mk_Dir
 send by client:               * `0x01 0x41 .... 0x04` ;[path_file_name]<br/>
