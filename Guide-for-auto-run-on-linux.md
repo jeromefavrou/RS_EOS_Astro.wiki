@@ -8,7 +8,7 @@ we are going to use this file path for guide "/home/pi/RS_EOS_Astro/RS_EOS_Astro
 2. open a text editor on sudo (nano,gedit,...) <br/>
  -> `sudo gedit` <br/> <br/>
 3. edit this file as this picture <br/>
-<img src=""/> <br/> <br/>
+<img src="tet.jpg"/> <br/> <br/>
 4. save as "rs_eos_Astro" in  "/etc/init.d" <br/> <br/>
 5. create a dynamic link of this scritp in the "/etc/rc3.d","/etc/rc43.d","/etc/rc5.d","/etc/rc6.d" <br/>
 -> `sudo ln -s /etc/init.d/rs_eos_Astro /etc/rc3.d/S01rs_eos_Astro` <br/>
