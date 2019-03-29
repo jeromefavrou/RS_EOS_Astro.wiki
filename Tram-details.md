@@ -10,7 +10,7 @@ this is the list of the tram and the structure of data <br/><br/>
 
 ###  Version
 send by client :              * `0x01 0x05 0x04` <br/>
-normal responding  of server: * `0x01 0x06 .... 0x04` <br/>
+normal responding  of server: * `0x01 0x06 .... 0x04` ;[release_version]<br/>
 
 ###  Close server
 send by client:               * `0x01 0x00 0x04` <br/>
@@ -21,7 +21,7 @@ send by client:               * `0x01 0x3A 0x04` <br/>
 normal responding  of server: * `0x01 0x06 0x04` <br/>
 
 ###  Capture_Eos_Dslr
-send by client:               * `0x01 0x3D .... 0x04` ; [exposure] <br/>
+send by client:               * `0x01 0x3D .... 0x04` ;[exposure] <br/>
 normal responding  of server: * `0x01 0x06 0x04` <br/>
 
 ###  Download
