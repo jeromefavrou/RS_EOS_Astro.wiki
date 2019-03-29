@@ -4,7 +4,7 @@ if all is good the server responding normally<br/>
 for the future "...." are the datas in (str); exemple (0x31 0x30 0x32 = "102") (ASCII table)<br/><br/>
 
 * `0x01 0x06 .... 0x04` = `SOH ACK .... EOT` ; this tram is a normal responding<br/>
-* `0x01 0x06 .... 0x04` = `SOH NAK .... EOT` ; this tram is an error responding<br/><br/>
+* `0x01 0x15 .... 0x04` = `SOH NAK .... EOT` ; this tram is an error responding<br/><br/>
 
 this is the list of the tram and the structure of data <br/><br/>
 
