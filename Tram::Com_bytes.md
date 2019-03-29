@@ -1,46 +1,67 @@
 <body>
 <table cellspacing="0" border="0">
 	<colgroup span="2" width="85"></colgroup>
-	<colgroup width="153"></colgroup>
+	<colgroup width="149"></colgroup>
+	<colgroup width="85"></colgroup>
 	<tr>
-		<td height="17" align="left">Byte (Hexa)</td>
-		<td align="left">Name</td>
-		<td align="left">Description</td>
+		<td height="17" align="left"><font face="Liberation Serif">Byte (Hexa)</font></td>
+		<td align="left"><font face="Liberation Serif">Name</font></td>
+		<td align="left"><font face="Liberation Serif">Description</font></td>
+		<td align="left">Version</td>
 	</tr>
 	<tr>
-		<td height="17" align="center"><b>0x01</b></td>
-		<td align="left">SOH</td>
-		<td align="left">Start of header</td>
+		<td height="17" align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><font face="Liberation Serif"><br></font></td>
+		<td align="left"><br></td>
 	</tr>
 	<tr>
-		<td height="17" align="center"><b>0x04</b></td>
-		<td align="left">EOT</td>
-		<td align="left">End of tram</td>
+		<td height="17" align="center"><b><font face="Liberation Serif">0x01</font></b></td>
+		<td align="left"><font face="Liberation Serif">SOH</font></td>
+		<td align="left"><font face="Liberation Serif">Start of header</font></td>
+		<td align="center">01.0</td>
 	</tr>
 	<tr>
-		<td height="17" align="center"><b>0x06</b></td>
-		<td align="left">ACK</td>
-		<td align="left">Acknowledge</td>
+		<td height="17" align="center"><b><font face="Liberation Serif">0x04</font></b></td>
+		<td align="left"><font face="Liberation Serif">EOT</font></td>
+		<td align="left"><font face="Liberation Serif">End of tram</font></td>
+		<td align="center">01.0</td>
 	</tr>
 	<tr>
-		<td height="17" align="center"><b>0x15</b></td>
-		<td align="left">NAK</td>
-		<td align="left">Negative Acknowledge</td>
+		<td height="17" align="center"><b><font face="Liberation Serif">0x05</font></b></td>
+		<td align="left"><font face="Liberation Serif">ENQ</font></td>
+		<td align="left"><font face="Liberation Serif">Enquiry, get version</font></td>
+		<td align="center">01.01</td>
 	</tr>
 	<tr>
-		<td height="17" align="center"><b>0x1F</b></td>
-		<td align="left">US</td>
-		<td align="left">Unit separator</td>
+		<td height="17" align="center"><b><font face="Liberation Serif">0x06</font></b></td>
+		<td align="left"><font face="Liberation Serif">ACK</font></td>
+		<td align="left"><font face="Liberation Serif">Acknowledge</font></td>
+		<td align="center">01.0</td>
 	</tr>
 	<tr>
-		<td height="17" align="center"><b>0x1D</b></td>
-		<td align="left">GS</td>
-		<td align="left">Group separator</td>
+		<td height="17" align="center"><b><font face="Liberation Serif">0x15</font></b></td>
+		<td align="left"><font face="Liberation Serif">NAK</font></td>
+		<td align="left"><font face="Liberation Serif">Negative Acknowledge</font></td>
+		<td align="center">01.0</td>
 	</tr>
 	<tr>
-		<td height="17" align="center"><b>0x00</b></td>
-		<td align="left">CS</td>
-		<td align="left">Close server (nullptr)</td>
+		<td height="17" align="center"><b><font face="Liberation Serif">0x1F</font></b></td>
+		<td align="left"><font face="Liberation Serif">US</font></td>
+		<td align="left"><font face="Liberation Serif">Unit separator</font></td>
+		<td align="center">01.0</td>
+	</tr>
+	<tr>
+		<td height="17" align="center"><b><font face="Liberation Serif">0x1D</font></b></td>
+		<td align="left"><font face="Liberation Serif">GS</font></td>
+		<td align="left"><font face="Liberation Serif">Group separator</font></td>
+		<td align="center">01.0</td>
+	</tr>
+	<tr>
+		<td height="17" align="center"><b><font face="Liberation Serif">0x00</font></b></td>
+		<td align="left"><font face="Liberation Serif">CS</font></td>
+		<td align="left"><font face="Liberation Serif">Close server (nullptr)</font></td>
+		<td align="center">01.0</td>
 	</tr>
 </table>
 <!-- ************************************************************************** -->
