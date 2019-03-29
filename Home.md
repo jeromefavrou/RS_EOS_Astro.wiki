@@ -1,2 +1,2 @@
 Welcome to the RS_EOS_Astro wiki! <br/>
-<img src="https://github.com/jeromefavrou/RS_EOS_Astro/blob/master/test.png" />
+<img src="https://astrob.in/392753/E/"><img src="https://astrob.in/392753/E/rawthumb/gallery/get.jpg?insecure" />
